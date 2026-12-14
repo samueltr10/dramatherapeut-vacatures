@@ -57,18 +57,17 @@
       <select id="distance">
         <option value="15">Tot 15 km</option>
         <option value="30">Tot 30 km</option>
-        <option value="50" selected>Tot 50 km</option>
+        <option value="50">Tot 50 km</option>
         <option value="75">Tot 75 km</option>
-        <option value="100">Tot 100 km</option>
+        <option value="100" selected>Tot 100 km</option>
         <option value="all">Heel Nederland</option>
       </select>
     </label>
     <label class="field">Doelgroep
       <select id="audience">
-        <option value="all">Alle</option>
+        <option value="all">Kinderen en jongeren</option>
         <option value="young">Jonge kinderen</option>
         <option value="kids">Kinderen</option>
-        <option value="youth">Kinderen en jongeren</option>
       </select>
     </label>
     <label class="field">Status
@@ -83,7 +82,6 @@
     </label>
   </div>
   <div class="checks">
-    <label><input type="checkbox" id="related" checked> Verwante banen tonen</label>
     <label><input type="checkbox" id="unknownPlace" checked> Ook met onbekende afstand</label>
     <label><input type="checkbox" id="onlyNew"> Alleen nieuw (7 dagen)</label>
     <label><input type="checkbox" id="zzp"> Alleen met zzp genoemd</label>
@@ -95,16 +93,16 @@
   <details>
     <summary>Bronnen van de laatste zoekronde</summary>
     <ul id="sources"></ul>
-    <p>Indeed en LinkedIn zitten hier niet in. Daarvoor kun je het beste een zoekalert op die sites zelf instellen. Plaats, doelgroep en uren zijn automatisch afgeleid uit de tekst, dus controleer die in de vacature zelf. De afstand is hemelsbreed vanaf Utrecht Centraal; de reistijd kan flink afwijken.</p>
+    <p>Alleen vacatures als drama-, vak- of creatief therapeut voor kinderen of jongeren staan hier; verwante banen en banen zonder duidelijke doelgroep vallen weg. Indeed en LinkedIn zitten hier niet in. Daarvoor kun je het beste een zoekalert op die sites zelf instellen. Plaats, doelgroep en uren zijn automatisch afgeleid uit de tekst, dus controleer die in de vacature zelf. De afstand is hemelsbreed vanaf Utrecht Centraal; de reistijd kan flink afwijken.</p>
   </details>
 </main>
 <script>
 const STATUS_KEY = 'vacature-status';
-const FILTER_KEY = 'vacature-filters';
+const FILTER_KEY = 'vacature-filters-v2';
 const STATUSES = ['', 'interessant', 'gesolliciteerd', 'afgewezen', 'verborgen'];
 const STATUS_LABEL = { '': 'Nog niet beoordeeld', interessant: 'Interessant', gesolliciteerd: 'Gesolliciteerd', afgewezen: 'Afgewezen', verborgen: 'Verbergen' };
 const SELECTS = ['distance', 'audience', 'status'];
-const CHECKS = ['related', 'unknownPlace', 'onlyNew', 'zzp'];
+const CHECKS = ['unknownPlace', 'onlyNew', 'zzp'];
 const $ = (id) => document.getElementById(id);
 
 function load(key) {
@@ -127,13 +125,11 @@ function matches(job) {
   const audience = $('audience').value;
   if (audience === 'young' && job.audience !== 'jonge kinderen') return false;
   if (audience === 'kids' && !['jonge kinderen', 'kinderen'].includes(job.audience)) return false;
-  if (audience === 'youth' && !['jonge kinderen', 'kinderen', 'jongeren'].includes(job.audience)) return false;
 
   const status = statuses[job.id] || '';
   const wanted = $('status').value;
   if (wanted === 'open' ? status === 'verborgen' : status !== wanted) return false;
 
-  if (!$('related').checked && job.role === 'related') return false;
   if ($('onlyNew').checked && !isNew(job)) return false;
   if ($('zzp').checked && job.contract !== 'zzp mogelijk') return false;
   return true;
@@ -220,7 +216,8 @@ async function start() {
   try {
     const res = await fetch('jobs.json', { cache: 'no-cache' });
     const data = await res.json();
-    jobs = data.jobs.filter((j) => !j.duplicate);
+    // Wat ze zelf als interessant of gesolliciteerd markeerde, blijft zichtbaar, ook als het buiten de filters valt.
+    jobs = data.jobs.filter((j) => !j.duplicate && (j.fits !== false || ['interessant', 'gesolliciteerd'].includes(statuses[j.id])));
     $('updated').textContent = `Bijgewerkt op ${new Date(data.updatedAt).toLocaleString('nl-NL', { dateStyle: 'long', timeStyle: 'short' })}`;
     $('sources').replaceChildren(...data.sources.map((s) => {
       const li = document.createElement('li');

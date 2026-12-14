@@ -1,4 +1,4 @@
-import { AUDIENCE_RULES, CORE_ROLES, HOME, OTHER_SPECIALISM, PLACES, PROVINCES, RELATED_ROLES, SCORES, WANTED_HOURS, WORKPLACE_RULES } from './config.mjs';
+import { AUDIENCE_RULES, CORE_ROLES, HOME, ONLY_CORE_ROLES, OTHER_SPECIALISM, PLACES, PROVINCES, RELATED_ROLES, SCORES, WANTED_AUDIENCES, WANTED_HOURS, WORKPLACE_RULES } from './config.mjs';
 
 const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '–', mdash: '—', euml: 'ë', eacute: 'é', iuml: 'ï' };
 export const decode = (s) => s
@@ -86,3 +86,5 @@ export function scoreJob(job) {
   if (job.hours && job.hours.max >= WANTED_HOURS.min && job.hours.min <= WANTED_HOURS.max) score += SCORES.hoursMatch;
   return score;
 }
+
+export const fitsProfile = (job) => (!ONLY_CORE_ROLES || job.role === 'core') && WANTED_AUDIENCES.includes(job.audience);

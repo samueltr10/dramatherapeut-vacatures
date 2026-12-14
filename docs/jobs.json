@@ -105,7 +105,8 @@
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": true
   },
   {
    "id": "https://therapiepraktijkzijn.nl/vacatures/vacature-vaktherapeut/",
@@ -128,7 +129,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": 21,
-   "duplicate": false
+   "duplicate": false,
+   "fits": true
   },
   {
    "id": "https://www.kindenmeer.nl/over-ons/vacatures/",
@@ -151,7 +153,8 @@
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": true
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-drama-of-muziek/",
@@ -171,7 +174,8 @@
    "active": false,
    "firstSeen": "2026-11-23T18:16:12.506Z",
    "lastSeen": "2026-11-23T18:16:12.506Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-drama-of-muziek/",
@@ -191,7 +195,8 @@
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/dramatherapeut-2/",
@@ -214,7 +219,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorische-therapeut-jeugd-gezin/",
@@ -237,7 +243,8 @@
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijyoep.nl/vacatures/psychomotorisch-therapeut-in-woerden/",
@@ -260,7 +267,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-11-25T17:17:08.707Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://therapiepraktijkzijn.nl/vacatures/vacature-psychomotorisch-therapeut/",
@@ -283,7 +291,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": 21,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijyoep.nl/vacatures/groepsbegeleider-jeugdzorg/",
@@ -306,7 +315,8 @@
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-drama-jeugd/",
@@ -329,7 +339,8 @@
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": true
   },
   {
    "id": "https://www.werkenbijyoep.nl/vacatures/beeldend-therapeut-in-amstelveen/",
@@ -352,7 +363,8 @@
    "active": false,
    "firstSeen": "2026-11-17T16:04:57.886Z",
    "lastSeen": "2026-12-10T22:52:42.684Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijyoep.nl/vacatures/werkbegeleider-jeugdzorg-in-den-haag-leiden/",
@@ -375,7 +387,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-11-15T13:58:41.088Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/oh-my-mood-venray-286-vaktherapeut/",
@@ -398,7 +411,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": null,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-halsteren-1338878/",
@@ -421,7 +435,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-drama-pmt-dansbeweging-1330713/",
@@ -444,7 +459,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-1334729/",
@@ -467,7 +483,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-1330411/",
@@ -490,7 +507,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/dramatherapeut-vervanging-zwangerschapsverlof/",
@@ -510,7 +528,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-11-29T15:38:09.906Z",
    "distanceKm": null,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorisch-therapeut-ambit/",
@@ -533,7 +552,8 @@
    "active": true,
    "firstSeen": "2026-12-11T23:36:58.326Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/beeldend-therapeut/",
@@ -556,7 +576,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": 8,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorisch-therapeut-1/",
@@ -579,7 +600,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": 16,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/oh-my-mood-286-psychomotorisch-therapeut/",
@@ -602,7 +624,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-11-29T15:38:09.906Z",
    "distanceKm": 1,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-psychosomatiek-eikenboom-4/",
@@ -625,7 +648,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": true
+   "duplicate": true,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/beeldend-therapeut-persoonlijkheidsstoornissen-ambit-1/",
@@ -648,7 +672,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "distanceKm": 8,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/vaktherapeut-beeldend-psychosomatiek-eikenboom-1/",
@@ -671,7 +696,8 @@
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-11-17T16:04:57.886Z",
    "distanceKm": 8,
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.accare.nl/laat-kinderen-en-jongeren-weer-opbloeien/vacature-overzicht/vaktherapeut-psychomotorische-therapie-pmt",
@@ -694,7 +720,8 @@
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://familysupporters.nl/vacature/psychomotorisch-therapeut-dordrecht/",
@@ -717,7 +744,8 @@
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijeemhart.nl/vacatures/persoonlijk-begeleider-hermes-huis-2",
@@ -740,7 +768,8 @@
    "active": true,
    "firstSeen": "2026-12-04T14:55:08.779Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt/",
@@ -763,7 +792,8 @@
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://familysupporters.nl/vacature/speltherapeut-apeldoorn/",
@@ -783,7 +813,8 @@
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://familysupporters.nl/vacature/psychomotorisch-therapeut-apeldoorn/",
@@ -803,7 +834,8 @@
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://familysupporters.nl/vacature/psychomotorisch-therapeut-rosmalen/",
@@ -826,7 +858,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-centrum-senioren/",
@@ -849,7 +882,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-11-16T15:52:51.856Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-dubbele-diagnose-ambulant/",
@@ -872,7 +906,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-mbt-deeltijd/",
@@ -895,7 +930,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-11-29T15:38:09.906Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-personacura-2/",
@@ -918,7 +954,8 @@
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-vaktherapeut-dans-en-beweging-1330389/",
@@ -941,7 +978,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-pmt-1342297/",
@@ -964,7 +1002,8 @@
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
-   "duplicate": false
+   "duplicate": false,
+   "fits": false
   }
  ]
 }

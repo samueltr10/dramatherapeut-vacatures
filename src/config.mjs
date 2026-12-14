@@ -15,7 +15,12 @@ export const RELATED_ROLES =
 // Afstanden zijn hemelsbreed vanaf Utrecht Centraal; de reistijd met OV kan flink afwijken.
 export const HOME = [52.0894, 5.11];
 // Mails gaan alleen over vacatures binnen deze afstand (of met onbekende afstand).
-export const MAIL_MAX_KM = 60;
+export const MAIL_MAX_KM = 100;
+
+// Wat op de pagina en in de mail komt. Verwante banen (beeldend, PMT, jeugdbegeleider) worden wel bijgehouden, maar niet getoond.
+export const ONLY_CORE_ROLES = true;
+// Vacatures zonder herkenbare doelgroep ('onbekend') vallen hierbuiten; vaak zijn dat banen met volwassenen.
+export const WANTED_AUDIENCES = ['jonge kinderen', 'kinderen', 'jongeren'];
 
 // [breedtegraad, lengtegraad], ongeveer het centrum van de plaats.
 export const PLACES = {

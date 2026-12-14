@@ -1,6 +1,6 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { setTimeout as sleep } from 'node:timers/promises';
-import { classifyRole, decode, findAudience, findContract, findDeadline, distanceKm, findHours, findPlace, findWorkplace, scoreJob, stripTags } from './analyze.mjs';
+import { classifyRole, decode, findAudience, findContract, findDeadline, distanceKm, findHours, findPlace, findWorkplace, fitsProfile, scoreJob, stripTags } from './analyze.mjs';
 import { CORE_ROLES, DROP_AFTER_DAYS, MAIL_MAX_KM, MAX_NEW_DETAILS_PER_RUN, PROVINCES, RELATED_ROLES, REQUEST_DELAY_MS, SOURCES, USER_AGENT } from './config.mjs';
 
 const DATA_FILE = 'docs/jobs.json';
@@ -229,6 +229,7 @@ async function main() {
     delete job.region;
     job.distanceKm = distanceKm(job.place);
     job.score = scoreJob(job);
+    job.fits = fitsProfile(job);
   }
 
   // Dubbele vacatures blijven bewaard maar gemarkeerd; anders lijken ze bij de volgende ronde weer nieuw.
@@ -241,7 +242,7 @@ async function main() {
     job.duplicate = keepers.get(key) !== job;
   }
   const list = [...jobs.values()].sort((a, b) => b.score - a.score || b.firstSeen.localeCompare(a.firstSeen));
-  const shown = list.filter((j) => !j.duplicate);
+  const shown = list.filter((j) => !j.duplicate && j.fits);
   mkdirSync('docs', { recursive: true });
   writeFileSync(DATA_FILE, `${JSON.stringify({ updatedAt: now, sources: sourceReports, jobs: list }, null, 1)}\n`);
 
