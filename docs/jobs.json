@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T21:43:59.526Z",
+ "updatedAt": "2026-12-15T01:54:31.654Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -21,8 +21,8 @@
   },
   {
    "name": "GGZ Vacatures",
-   "candidates": 9,
-   "jobs": 9,
+   "candidates": 10,
+   "jobs": 10,
    "error": null
   },
   {
@@ -45,8 +45,8 @@
   },
   {
    "name": "YOEP",
-   "candidates": 1,
-   "jobs": 1,
+   "candidates": 0,
+   "jobs": 0,
    "error": null
   },
   {
@@ -81,7 +81,7 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 12,
+   "candidates": 13,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": true
   },
@@ -127,7 +127,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": true
@@ -152,7 +152,7 @@
    "score": 90,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": true
   },
@@ -194,7 +194,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -218,7 +218,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -242,7 +242,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -289,10 +289,34 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": false
+  },
+  {
+   "id": "https://www.werkenbijeemhart.nl/vacatures/muziektherapeut",
+   "url": "https://www.werkenbijeemhart.nl/vacatures/muziektherapeut",
+   "title": "Muziektherapeut",
+   "employer": "Werken bij Eemhart",
+   "source": "Eemhart",
+   "role": "related",
+   "place": "Baarn",
+   "distanceKm": 18,
+   "hours": {
+    "min": 32,
+    "max": 32
+   },
+   "deadline": null,
+   "audience": "kinderen",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 55,
+   "active": true,
+   "firstSeen": "2026-12-15T01:54:31.654Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
+   "fits": false,
+   "duplicate": false
   },
   {
    "id": "https://www.werkenbijyoep.nl/vacatures/groepsbegeleider-jeugdzorg/",
@@ -312,7 +336,7 @@
    "workplace": "jeugdzorg",
    "contract": "onbekend",
    "score": 55,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-11-23T18:16:12.506Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "duplicate": false,
@@ -338,7 +362,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": true
   },
@@ -409,7 +433,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": null,
    "duplicate": false,
    "fits": false
@@ -434,7 +458,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -458,7 +482,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -482,7 +506,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -506,7 +530,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -532,6 +556,30 @@
    "fits": false
   },
   {
+   "id": "https://ggzvacatures.nl/vacature/psychomotorisch-therapeut-ambit/",
+   "url": "https://ggzvacatures.nl/vacature/psychomotorisch-therapeut-ambit/",
+   "title": "Psychomotorisch Therapeut AMBIT",
+   "employer": "Altrecht Persoonlijkheidsstoornissen",
+   "source": "GGZ Vacatures",
+   "role": "related",
+   "place": "Utrecht",
+   "distanceKm": 1,
+   "hours": {
+    "min": 36,
+    "max": 36
+   },
+   "deadline": "2027-01-31",
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 35,
+   "active": true,
+   "firstSeen": "2026-12-15T01:54:31.654Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
+   "fits": false,
+   "duplicate": true
+  },
+  {
    "id": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorisch-therapeut-ambit/",
    "url": "https://www.werkenbijaltrecht.nl/vacatures/psychomotorisch-therapeut-ambit/",
    "title": "Psychomotorisch Therapeut AMBIT",
@@ -551,7 +599,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-12-11T23:36:58.326Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -574,7 +622,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": 8,
    "duplicate": false,
    "fits": false
@@ -598,7 +646,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": 16,
    "duplicate": false,
    "fits": false
@@ -647,7 +695,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": true,
    "fits": false
   },
@@ -670,7 +718,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "distanceKm": 8,
    "duplicate": false,
    "fits": false
@@ -719,7 +767,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -743,7 +791,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -765,7 +813,7 @@
    "workplace": "overig",
    "contract": "onbekend",
    "score": 15,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-04T14:55:08.779Z",
    "lastSeen": "2026-12-13T21:43:59.526Z",
    "duplicate": false,
@@ -791,7 +839,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -812,7 +860,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -833,7 +881,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -857,7 +905,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -905,7 +953,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -953,7 +1001,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -977,7 +1025,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   },
@@ -1001,7 +1049,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-13T21:43:59.526Z",
+   "lastSeen": "2026-12-15T01:54:31.654Z",
    "duplicate": false,
    "fits": false
   }
