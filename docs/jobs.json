@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:17:59.881Z",
+ "updatedAt": "2026-12-17T13:12:35.099Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -15,8 +15,8 @@
   },
   {
    "name": "Youké",
-   "candidates": 0,
-   "jobs": 0,
+   "candidates": 2,
+   "jobs": 2,
    "error": null
   },
   {
@@ -39,9 +39,9 @@
   },
   {
    "name": "Kind & meer",
-   "candidates": 1,
-   "jobs": 1,
-   "error": null
+   "candidates": 0,
+   "jobs": 0,
+   "error": "fetch failed"
   },
   {
    "name": "YOEP",
@@ -81,7 +81,7 @@
   },
   {
    "name": "Zorgselect",
-   "candidates": 13,
+   "candidates": 14,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": true
   },
@@ -127,7 +127,7 @@
    "score": 95,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": true
@@ -194,7 +194,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-17T16:04:57.886Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -218,7 +218,7 @@
    "score": 70,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -242,7 +242,7 @@
    "score": 65,
    "active": true,
    "firstSeen": "2026-11-23T18:16:12.506Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -289,7 +289,7 @@
    "score": 60,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": false
@@ -314,7 +314,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-12-15T01:54:31.654Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "fits": false,
    "duplicate": false
   },
@@ -362,7 +362,7 @@
    "score": 55,
    "active": true,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": true
   },
@@ -391,6 +391,30 @@
    "fits": false
   },
   {
+   "id": "https://werkenbijyouke.nl/vacatures/ambulant-gezinsbegeleider-boost-1370176/",
+   "url": "https://werkenbijyouke.nl/vacatures/ambulant-gezinsbegeleider-boost-1370176/",
+   "title": "Ambulant gezinsbegeleider BOOST",
+   "employer": "Youké",
+   "source": "Youké",
+   "role": "related",
+   "place": null,
+   "distanceKm": null,
+   "hours": {
+    "min": 24,
+    "max": 32
+   },
+   "deadline": null,
+   "audience": "kinderen",
+   "workplace": "jeugdzorg",
+   "contract": "onbekend",
+   "score": 45,
+   "active": true,
+   "firstSeen": "2026-12-17T13:12:35.099Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
+   "fits": false,
+   "duplicate": false
+  },
+  {
    "id": "https://ggzvacatures.nl/vacature/oh-my-mood-venray-286-vaktherapeut/",
    "url": "https://ggzvacatures.nl/vacature/oh-my-mood-venray-286-vaktherapeut/",
    "title": "Vaktherapeut",
@@ -409,8 +433,56 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "distanceKm": null,
+   "duplicate": false,
+   "fits": false
+  },
+  {
+   "id": "https://werkenbijyouke.nl/vacatures/tijdelijk-ambulant-gezinsbegeleider-boost-1370190/",
+   "url": "https://werkenbijyouke.nl/vacatures/tijdelijk-ambulant-gezinsbegeleider-boost-1370190/",
+   "title": "Tijdelijk Ambulant gezinsbegeleider BOOST",
+   "employer": "Youké",
+   "source": "Youké",
+   "role": "related",
+   "place": null,
+   "distanceKm": null,
+   "hours": {
+    "min": 24,
+    "max": 24
+   },
+   "deadline": null,
+   "audience": "kinderen",
+   "workplace": "jeugdzorg",
+   "contract": "onbekend",
+   "score": 40,
+   "active": true,
+   "firstSeen": "2026-12-17T13:12:35.099Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
+   "fits": false,
+   "duplicate": false
+  },
+  {
+   "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-drama-pmt-dansbeweging-1330713/",
+   "url": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-drama-pmt-dansbeweging-1330713/",
+   "title": "Vaktherapeut Drama/PMT/Dans&Beweging",
+   "employer": "De Viersprong",
+   "source": "De Viersprong",
+   "role": "core",
+   "place": "Bergen op Zoom",
+   "distanceKm": 87,
+   "hours": {
+    "min": 36,
+    "max": 36
+   },
+   "deadline": null,
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 40,
+   "active": true,
+   "firstSeen": "2026-11-05T14:42:40.994Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -434,31 +506,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
-   "duplicate": false,
-   "fits": false
-  },
-  {
-   "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-drama-pmt-dansbeweging-1330713/",
-   "url": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-drama-pmt-dansbeweging-1330713/",
-   "title": "Vaktherapeut Drama/PMT/Dans&Beweging",
-   "employer": "De Viersprong",
-   "source": "De Viersprong",
-   "role": "core",
-   "place": "Bergen op Zoom",
-   "distanceKm": 87,
-   "hours": {
-    "min": 36,
-    "max": 36
-   },
-   "deadline": null,
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 40,
-   "active": true,
-   "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -482,7 +530,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -506,7 +554,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -551,7 +599,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-12-15T01:54:31.654Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "fits": false,
    "duplicate": true
   },
@@ -575,7 +623,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-12-11T23:36:58.326Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -598,7 +646,7 @@
    "score": 35,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "distanceKm": 16,
    "duplicate": false,
    "fits": false
@@ -671,7 +719,7 @@
    "score": 30,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": true,
    "fits": false
   },
@@ -694,7 +742,7 @@
    "score": 30,
    "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "distanceKm": 8,
    "duplicate": false,
    "fits": false
@@ -743,7 +791,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -767,7 +815,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -815,7 +863,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-11-12T15:19:44.860Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -836,7 +884,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -857,7 +905,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -881,7 +929,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -905,7 +953,7 @@
    "score": 5,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -953,7 +1001,7 @@
    "score": 0,
    "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -977,7 +1025,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   },
@@ -1001,7 +1049,7 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-16T17:17:59.881Z",
+   "lastSeen": "2026-12-17T13:12:35.099Z",
    "duplicate": false,
    "fits": false
   }
