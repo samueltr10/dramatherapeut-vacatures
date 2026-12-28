@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:25:45.338Z",
+ "updatedAt": "2026-12-28T16:46:35.740Z",
  "sources": [
   {
    "name": "Altrecht",
@@ -11,24 +11,24 @@
    "name": "Eemhart",
    "candidates": 0,
    "jobs": 0,
-   "error": "fetch failed"
+   "error": null
   },
   {
    "name": "Youké",
-   "candidates": 0,
-   "jobs": 0,
-   "error": "fetch failed"
+   "candidates": 2,
+   "jobs": 2,
+   "error": null
   },
   {
    "name": "GGZ Vacatures",
-   "candidates": 8,
-   "jobs": 8,
+   "candidates": 6,
+   "jobs": 6,
    "error": null
   },
   {
    "name": "Therapiepraktijk Zijn",
-   "candidates": 0,
-   "jobs": 0,
+   "candidates": 2,
+   "jobs": 2,
    "error": null
   },
   {
@@ -41,7 +41,7 @@
    "name": "Kind & meer",
    "candidates": 0,
    "jobs": 0,
-   "error": null
+   "error": "fetch failed"
   },
   {
    "name": "YOEP",
@@ -75,13 +75,13 @@
   },
   {
    "name": "De Viersprong",
-   "candidates": 0,
-   "jobs": 0,
-   "error": "fetch failed"
+   "candidates": 6,
+   "jobs": 6,
+   "error": null
   },
   {
    "name": "Zorgselect",
-   "candidates": 11,
+   "candidates": 13,
    "jobs": 0,
    "error": null
   }
@@ -104,7 +104,7 @@
    "score": 100,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": true
   },
@@ -125,9 +125,9 @@
    "workplace": "praktijk",
    "contract": "onbekend",
    "score": 95,
-   "active": false,
+   "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": true
@@ -157,6 +157,30 @@
    "fits": true
   },
   {
+   "id": "https://ggzvacatures.nl/vacature/activiteitentherapeut-vaktherapeut-ggz-hic-ouderen/",
+   "url": "https://ggzvacatures.nl/vacature/activiteitentherapeut-vaktherapeut-ggz-hic-ouderen/",
+   "title": "Activiteitentherapeut / Vaktherapeut GGZ HIC Ouderen",
+   "employer": "Altrecht Acute Psychiatrie",
+   "source": "GGZ Vacatures",
+   "role": "core",
+   "place": "Zeist",
+   "distanceKm": 8,
+   "hours": {
+    "min": 36,
+    "max": 36
+   },
+   "deadline": "2027-01-30",
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 75,
+   "active": true,
+   "firstSeen": "2026-12-28T16:46:35.740Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
+   "fits": false,
+   "duplicate": false
+  },
+  {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-drama-of-muziek/",
    "url": "https://ggzvacatures.nl/vacature/vaktherapeut-beeldend-drama-of-muziek/",
    "title": "Vaktherapeut beeldend, drama of muziek",
@@ -171,7 +195,7 @@
    "workplace": "overig",
    "contract": "onbekend",
    "score": 70,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-11-17T16:04:57.886Z",
    "lastSeen": "2026-12-27T13:25:45.338Z",
    "duplicate": false,
@@ -242,9 +266,9 @@
    "workplace": "praktijk",
    "contract": "onbekend",
    "score": 60,
-   "active": false,
+   "active": true,
    "firstSeen": "2026-11-02T21:34:07.466Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "distanceKm": 21,
    "duplicate": false,
    "fits": false
@@ -341,7 +365,7 @@
    "score": 55,
    "active": false,
    "firstSeen": "2026-11-10T14:56:51.651Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": true
   },
@@ -389,7 +413,7 @@
    "score": 45,
    "active": true,
    "firstSeen": "2026-12-17T13:12:35.099Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "fits": false,
    "duplicate": false
   },
@@ -410,7 +434,7 @@
    "workplace": "overig",
    "contract": "onbekend",
    "score": 45,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-11-02T21:34:07.466Z",
    "lastSeen": "2026-12-27T13:25:45.338Z",
    "distanceKm": null,
@@ -437,9 +461,33 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-12-17T13:12:35.099Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "fits": false,
    "duplicate": false
+  },
+  {
+   "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-1334729/",
+   "url": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-1334729/",
+   "title": "Vaktherapeut – GDGS",
+   "employer": "De Viersprong",
+   "source": "De Viersprong",
+   "role": "core",
+   "place": "Halsteren",
+   "distanceKm": 85,
+   "hours": {
+    "min": 36,
+    "max": 36
+   },
+   "deadline": null,
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 40,
+   "active": true,
+   "firstSeen": "2026-11-05T14:42:40.994Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
+   "duplicate": false,
+   "fits": false
   },
   {
    "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-1330411/",
@@ -461,7 +509,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -485,7 +533,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -509,31 +557,7 @@
    "score": 40,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
-   "duplicate": false,
-   "fits": false
-  },
-  {
-   "id": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-1334729/",
-   "url": "https://www.werkenbijdeviersprong.nl/vacature/vaktherapeut-gdgs-1334729/",
-   "title": "Vaktherapeut – GDGS",
-   "employer": "De Viersprong",
-   "source": "De Viersprong",
-   "role": "core",
-   "place": "Halsteren",
-   "distanceKm": 85,
-   "hours": {
-    "min": 36,
-    "max": 36
-   },
-   "deadline": null,
-   "audience": "onbekend",
-   "workplace": "overig",
-   "contract": "onbekend",
-   "score": 40,
-   "active": true,
-   "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -576,7 +600,7 @@
    "workplace": "overig",
    "contract": "onbekend",
    "score": 35,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-15T01:54:31.654Z",
    "lastSeen": "2026-12-27T13:25:45.338Z",
    "fits": false,
@@ -746,7 +770,7 @@
    "score": 25,
    "active": true,
    "firstSeen": "2026-12-02T02:42:32.858Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -770,7 +794,7 @@
    "score": 15,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -816,7 +840,7 @@
    "workplace": "overig",
    "contract": "onbekend",
    "score": 15,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-11-12T15:19:44.860Z",
    "lastSeen": "2026-12-27T13:25:45.338Z",
    "duplicate": false,
@@ -839,7 +863,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-08T18:35:03.593Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -860,7 +884,7 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-12-07T19:42:39.431Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -884,9 +908,57 @@
    "score": 10,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
+  },
+  {
+   "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-mbt-deeltijd/",
+   "url": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-mbt-deeltijd/",
+   "title": "Senior Vaktherapeut PMT- MBT deeltijd",
+   "employer": "GGZ Breburg",
+   "source": "GGZ Vacatures",
+   "role": "related",
+   "place": "Noord-Brabant",
+   "distanceKm": null,
+   "hours": {
+    "min": 24,
+    "max": 32
+   },
+   "deadline": "2027-01-30",
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 5,
+   "active": true,
+   "firstSeen": "2026-12-28T16:46:35.740Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
+   "fits": false,
+   "duplicate": false
+  },
+  {
+   "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-dubbele-diagnose-ambulant/",
+   "url": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-dubbele-diagnose-ambulant/",
+   "title": "Senior Vaktherapeut PMT- Dubbele Diagnose Ambulant",
+   "employer": "GGZ Breburg",
+   "source": "GGZ Vacatures",
+   "role": "related",
+   "place": "Noord-Brabant",
+   "distanceKm": null,
+   "hours": {
+    "min": 32,
+    "max": 32
+   },
+   "deadline": "2027-01-30",
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 5,
+   "active": true,
+   "firstSeen": "2026-12-28T16:46:35.740Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
+   "fits": false,
+   "duplicate": false
   },
   {
    "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-dubbele-diagnose-ambulant/",
@@ -937,26 +1009,50 @@
    "fits": false
   },
   {
-   "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-personacura-2/",
-   "url": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-personacura-2/",
-   "title": "Vaktherapeut PMT – PersonaCura",
+   "id": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-personacura/",
+   "url": "https://ggzvacatures.nl/vacature/senior-vaktherapeut-pmt-personacura/",
+   "title": "Senior Vaktherapeut PMT - PersonaCura",
    "employer": "GGZ Breburg",
    "source": "GGZ Vacatures",
    "role": "related",
    "place": "Noord-Brabant",
    "distanceKm": null,
    "hours": {
-    "min": 24,
-    "max": 24
+    "min": 8,
+    "max": 16
    },
-   "deadline": "2026-11-29",
+   "deadline": "2027-01-30",
    "audience": "onbekend",
    "workplace": "overig",
    "contract": "onbekend",
    "score": 0,
-   "active": false,
+   "active": true,
+   "firstSeen": "2026-12-28T16:46:35.740Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
+   "fits": false,
+   "duplicate": false
+  },
+  {
+   "id": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-vaktherapeut-dans-en-beweging-1330389/",
+   "url": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-vaktherapeut-dans-en-beweging-1330389/",
+   "title": "Psychomotorisch therapeut / Vaktherapeut Dans en Beweging",
+   "employer": "De Viersprong",
+   "source": "De Viersprong",
+   "role": "related",
+   "place": "Halsteren",
+   "distanceKm": 85,
+   "hours": {
+    "min": 28,
+    "max": 32
+   },
+   "deadline": null,
+   "audience": "onbekend",
+   "workplace": "overig",
+   "contract": "onbekend",
+   "score": 0,
+   "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-27T13:25:45.338Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
@@ -980,31 +1076,31 @@
    "score": 0,
    "active": true,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-28T16:46:35.740Z",
    "duplicate": false,
    "fits": false
   },
   {
-   "id": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-vaktherapeut-dans-en-beweging-1330389/",
-   "url": "https://www.werkenbijdeviersprong.nl/vacature/psychomotorisch-therapeut-vaktherapeut-dans-en-beweging-1330389/",
-   "title": "Psychomotorisch therapeut / Vaktherapeut Dans en Beweging",
-   "employer": "De Viersprong",
-   "source": "De Viersprong",
+   "id": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-personacura-2/",
+   "url": "https://ggzvacatures.nl/vacature/vaktherapeut-pmt-personacura-2/",
+   "title": "Vaktherapeut PMT – PersonaCura",
+   "employer": "GGZ Breburg",
+   "source": "GGZ Vacatures",
    "role": "related",
-   "place": "Halsteren",
-   "distanceKm": 85,
+   "place": "Noord-Brabant",
+   "distanceKm": null,
    "hours": {
-    "min": 28,
-    "max": 32
+    "min": 24,
+    "max": 24
    },
-   "deadline": null,
+   "deadline": "2026-11-29",
    "audience": "onbekend",
    "workplace": "overig",
    "contract": "onbekend",
    "score": 0,
-   "active": true,
+   "active": false,
    "firstSeen": "2026-11-05T14:42:40.994Z",
-   "lastSeen": "2026-12-26T13:12:56.380Z",
+   "lastSeen": "2026-12-27T13:25:45.338Z",
    "duplicate": false,
    "fits": false
   }
